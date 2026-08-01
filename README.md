@@ -2,7 +2,7 @@
 
 Landing page para a **Caparica Dogs** — empresa de cuidados, treino e hotel canino em Almada, Portugal.
 
-## 🌐 Site ao vivo
+## 🌐 Site
 [caparica-dogs.com](https://caparica-dogs.com)
 
 ## Sobre o projeto
